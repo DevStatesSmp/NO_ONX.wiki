@@ -16,7 +16,7 @@
   pip install -r requirements.txt
   ```
 `
-Now you can run NO_ONX using `python src/noonx_shell.py` (or `python noonx.py`) or use `NO_ONX.exe`
+Usage: `nnx <argument> [...]`
 # 📄 Contents
 
 - [Changelog](https://github.com/DevStatesSmp/NO_ONX/blob/main/CHANGELOG.md)
