@@ -66,22 +66,58 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['...\\NO_ONX\\noonx.ico'], # Change into your NO_ONX icon path
+    icon=['path\\to\\noonx.ico'], # Change this into to your icon path
 )
 ```
 
 ---
 
 ## 🧩 Plugin Development Guide
+### handle_error() Function
+Usage: `handle_error(content_type, value, reason, to_stderr=True, exit_code=1)`
 
+<!--StartFragment--><html><head></head><body>
+Parameter | Type | Description
+-- | -- | --
+content_type | ErrorContent | Type of error (e.g. `READFILE_ERROR`, `WHEN_RUNNING_ERROR`)
+value | str / Any | Value or context related to the error (e.g. a file path, command string)
+reason | ErrorReason | Specific reason (e.g. `FILE_NOT_FOUND`, `PERMISSION_DENIED`)
+to_stderr | bool (optional) | If True, prints error to stderr; otherwise to stdout (Default: `True`)
+exit_code | int / None | Program exit code. `1` for error exit, `None` to continue execution
+
+### Making new commands
 1. Go to the `plugin/` folder.
-2. Create a new file, Ex: `my_plugin.py`.
+2. Create a new file, Ex: `template.py`.
 3. Write the plugin function like this:
 
 ```python
+import os
+import sys
+sys.path.append(os.path.join(os.path.dirname(__file__), "..", "..", "utils"))
+from src.utils.getError import handle_error, ErrorContent, ErrorReason
+
 def execute(args=None): # execute function is required
-    print("Example command")
+    template = True
+    if template:
+        handle_error(ErrorContent.WHEN_RUNNING_ERROR, f"Template: {template}", ErrorReason.FILE_NOT_FOUND, to_stderr=True, exit_code=1)
+        # Result: [!] Error when running comand: Template: True, File not found.
+    else:
+        print("Template command executed.")
 ```
+
+Result:
+```bashrc
+┌──(username㉿HOSTNAME)-(NO_ONX v0.3.1 Beta)
+└─$ nnx --plugin template
+[PLUGIN] Loaded: init (Required)
+[PLUGIN] Loaded: template
+Do you want to use 'template'? (y/N): y
+[!] Error when running comand: Template: True, File not found.
+
+┌──(username㉿HOSTNAME)-(NO_ONX v0.3.1 Beta)
+└─$ |
+```
+
 
 4. Run it via terminal:
 
