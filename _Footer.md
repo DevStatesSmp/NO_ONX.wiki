@@ -20,5 +20,5 @@
 </p>
 
 <p align="center" style="font-size: 0.9em;">
-  📁 Need help? Check our <a href="https://github.com/DevStatesSmp/NO_ONX/wiki">Wiki</a> — 🔧 Want to contribute? See our <a href="https://github.com/DevStatesSmp/NO_ONX/blob/main/doc/DEV_GUIDE.md">Dev Guide</a>
+  📁 Need help? Check <a href="https://github.com/DevStatesSmp/NO_ONX/wiki">Wiki</a> — 🔧 Want to contribute? See our <a href="https://github.com/DevStatesSmp/NO_ONX/blob/main/doc/DEV_GUIDE.md">Dev Guide</a>
 </p>
