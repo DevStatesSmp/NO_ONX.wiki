@@ -119,8 +119,8 @@ Do you want to use 'template'? (y/N): y
 ```
 
 
-4. Run it via terminal:
+Or run it via terminal:
 
 ```bash
-nnx --plugin my_plugin.py
+python noonx.py --plugin template.py # Faster way
 ```
