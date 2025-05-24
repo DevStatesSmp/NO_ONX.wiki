@@ -22,8 +22,6 @@ pip install -r requirements.txt
 ## 🛠️ HOW TO BUILD
 
 > Make sure you had installed `PyInstaller` before and `noonx_shell.spec` is not deleted
-
-If `noonx_shell.spec` not exists or got deleted then copy & paste this code: [Link](https://raw.githubusercontent.com/DevStatesSmp/NO_ONX/main/noonx_shell.spec)
 ```bashrc
 pyinstaller --onefile --hidden-import=encodings --icon=...\NO_ONX\noonx.ico src\noonx_shell.py
 ```
