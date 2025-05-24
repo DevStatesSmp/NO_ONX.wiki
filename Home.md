@@ -26,13 +26,3 @@ Now you can run NO_ONX using `python src/noonx_shell.py` (or `python noonx.py`) 
 ---
 
 Made with ❤️ by [DevStatesSmp](https://github.com/DevStatesSmp)
-
-<p align=>
-  <a href="https://github.com/DevStatesSmp/NO_ONX/releases/tag/beta-v0.3.1">
-    <img src="https://img.shields.io/badge/NO_ONX-v0.3.1%20Beta-orange?style=flat-square" alt="Latest Release" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://t.me/+-hUpHRhvj9wyYmE1">
-    <img src="https://img.shields.io/badge/Telegram-Bug%20report%20and%20feedback-blue?style=flat-square" alt="Telegram" />
-  </a>
-</p>
