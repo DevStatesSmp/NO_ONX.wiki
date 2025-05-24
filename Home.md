@@ -21,6 +21,6 @@ Now you can run NO_ONX using `python src/noonx_shell.py` (or `python noonx.py`) 
 
 - [Changelog](https://github.com/DevStatesSmp/NO_ONX/blob/main/CHANGELOG.md)
 - [Commands Guide](https://github.com/DevStatesSmp/NO_ONX/wiki/Commands-Guide)
-- [Plugin Development](https://github.com/DevStatesSmp/NO_ONX/blob/main/doc/DEV_GUIDE.md)
+- [Plugin Development](https://github.com/DevStatesSmp/NO_ONX/wiki/Developer-Guide)
 
 ---
