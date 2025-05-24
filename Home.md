@@ -22,5 +22,6 @@ Usage: `nnx <argument> [...]`
 - [Changelog](https://github.com/DevStatesSmp/NO_ONX/blob/main/CHANGELOG.md)
 - [Commands Guide](https://github.com/DevStatesSmp/NO_ONX/wiki/Commands-Guide)
 - [Plugin Development](https://github.com/DevStatesSmp/NO_ONX/wiki/Developer-Guide)
+- [Bug report and feedback](https://t.me/+-hUpHRhvj9wyYmE1)
 
 ---
