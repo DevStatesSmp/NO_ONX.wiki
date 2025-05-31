@@ -40,15 +40,64 @@ reason | ErrorReason | Specific reason (e.g. `FILE_NOT_FOUND`, `PERMISSION_DENIE
 to_stderr | bool (optional) | If True, prints error to stderr; otherwise to stdout (Default: `True`)
 exit_code | int / None | Program exit code. `1` for error exit, `None` to continue execution
 
+
+### ✳️ Plugin Structure
+All plugins must follow this folder structure:<br>
+`your_plugin_folder/`<br>
+`├── your_plugin.py`<br>
+`└── plugin.json  ← REQUIRED`<br>
+
+plugin.json example:
+```json
+{
+    "id": "compare_mod", // Your plugin ID
+    "name": "Compare Mod", // Your plugin name
+    "version": "1.1", // Your plugin version
+    "description": "A modded version of Compare command", // Your plugin description
+    "author": "DevStatesSmp", // Your name
+    "url": "https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/compare_mod.rar" // Not necessary
+}
+```
+
+### Plugins Repository
+- Create a repository
+- Your repository must be like this structure:<br>
+`plugins/plugins.rar`<br>
+`├── your_plugin.py`<br>
+`└── plugins.json  ← REQUIRED`<br>
+- Hosting your reposity
+- Get your plugins raw link (ex: `https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/Compare_modv1.1.rar`)
+- Create `plugins.json`, example:
+```json
+{
+  "store_version": "1.0",
+  "store_name": "NNX Plugin Store",
+  "store_description": "Official plugin repository for NNX",
+  
+  "plugins": [
+    {
+      "id": "compare_mod", // Your plugin ID
+      "name": "Compare Mod", // Your plugin name
+      "version": "1.1", // Your plugin version
+      "description": "A modded version of Compare command", // Your plugin description
+      "author": "DevStatesSmp", // Your name
+      "url": "https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/Compare_modv1.1.rar", // Your plugin raw link
+      "install": {
+        "type": "rar",
+        "target": "plugins/compare" # Target
+      }
+    }
+  ]
+}
+```
+**Note: Plugins archive file only support `.rar` and `.7z`**
+
 ### Making new commands
 1. Go to the `plugin/` folder.
 2. Create a new file, Ex: `template.py`.
 3. Write the plugin function like this:
 
 ```python
-import os
-import sys
-sys.path.append(os.path.join(os.path.dirname(__file__), "..", "..", "utils"))
 from src.utils.getError import handle_error, ErrorContent, ErrorReason
 
 def execute(args=None): # execute function is required
@@ -62,20 +111,26 @@ def execute(args=None): # execute function is required
 
 Result:
 ```bashrc
-┌──(username㉿HOSTNAME)-(NO_ONX v0.3.1 Beta)
-└─$ nnx --plugin template
-[PLUGIN] Loaded: init (Required)
-[PLUGIN] Loaded: template
-Do you want to use 'template'? (y/N): y
-[!] Error when running comand: Template: True, File not found.
+╭─[NNX :: NO_ONX v0.3.1.2exp Beta]──[C:\noonx]
+╰─[DevStatesSmp@DEVSTATESSMP]⟶ $ nnx --plugin template
 
-┌──(username㉿HOSTNAME)-(NO_ONX v0.3.1 Beta)
-└─$ |
+[CORE] Loaded: init (Required)
+[CORE] Loaded: plugins_manager (Required)
+
+[PLUGIN] Loaded: template
+
+[PLUGINS] Available Plugins:
+- Template (v1.0)
+
+Do you want to use 'template'? (y/N):
+[!] [Error when running comand: Template: True, File not found.
+╭─[NNX :: NO_ONX v0.3.1.2exp Beta]──[C:\noonx]
+╰─[DevStatesSmp@DEVSTATESSMP]⟶ $ |
 ```
 
 
 Or run it via terminal:
 
 ```bash
-python noonx.py --plugin template.py # Faster way
+python noonx.py --plugin template # Faster way
 ```
