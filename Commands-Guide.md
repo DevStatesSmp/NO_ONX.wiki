@@ -146,6 +146,10 @@
 
 ---
 
+## 📦 9. Sandbox
+
+* `--sandbox --profile <profile_name> --file [target_file]`
+
 ## ⚠️ Notes
 
 * All commands are **case-insensitive**.
