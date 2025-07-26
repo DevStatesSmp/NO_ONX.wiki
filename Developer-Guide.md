@@ -58,40 +58,6 @@ plugin.json example:
     "url": "https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/compare_mod.rar" // Not necessary
 }
 ```
-
-### Plugins Repository
-- Create a repository
-- Your repository must be like this structure:<br>
-`plugins/plugins.rar`<br>
-`├── your_plugin.py`<br>
-`└── plugins.json  ← REQUIRED`<br>
-- Hosting your reposity
-- Get your plugins raw link (ex: `https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/Compare_modv1.1.rar`)
-- Create `plugins.json`, example:
-```json
-{
-  "store_version": "1.0",
-  "store_name": "NNX Plugin Store",
-  "store_description": "Official plugin repository for NNX",
-  
-  "plugins": [
-    {
-      "id": "compare_mod", // Your plugin ID
-      "name": "Compare Mod", // Your plugin name
-      "version": "1.1", // Your plugin version
-      "description": "A modded version of Compare command", // Your plugin description
-      "author": "DevStatesSmp", // Your name
-      "url": "https://github.com/DevStatesSmp/NNX-Plugin-Store/raw/main/plugins/Compare_modv1.1.rar", // Your plugin raw link
-      "install": {
-        "type": "rar",
-        "target": "plugins/compare" # Target
-      }
-    }
-  ]
-}
-```
-**Note: Plugins archive file only support `.rar` and `.7z`**
-
 ### Making new commands
 1. Go to the `plugin/` folder.
 2. Create a new file, Ex: `template.py`.
