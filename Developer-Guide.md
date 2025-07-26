@@ -77,7 +77,7 @@ def execute(args=None): # execute function is required
 
 Result:
 ```bashrc
-╭─[NNX :: NO_ONX v0.3.1.2exp Beta]──[C:\noonx]
+╭─[NNX :: NO_ONX v0.3.2 Beta]──[Github ver.]
 ╰─[DevStatesSmp@DEVSTATESSMP]⟶ $ nnx --plugin template
 
 [CORE] Loaded: init (Required)
@@ -90,7 +90,7 @@ Result:
 
 Do you want to use 'template'? (y/N):
 [!] [Error when running comand: Template: True, File not found.
-╭─[NNX :: NO_ONX v0.3.1.2exp Beta]──[C:\noonx]
+╭─[NNX :: NO_ONX v0.3.2 Beta]──[Github ver.]
 ╰─[DevStatesSmp@DEVSTATESSMP]⟶ $ |
 ```
 
