@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 > Make sure you had installed `PyInstaller` before and `noonx_shell.spec` is not deleted
 ```bashrc
-pyinstaller --onefile --hidden-import=encodings --icon=...\NO_ONX\noonx.ico src\noonx_shell.py
+pyinstaller --onefile --icon=D:\noonx\noonx.ico --add-data "src\config\SETTING.json;src\config" --add-data "src\config\FEATURE.json;src\config" --add-data "src\plugins;src\plugins"  src\noonx_shell.py
 ```
 ---
 
