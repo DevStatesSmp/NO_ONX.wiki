@@ -21,9 +21,14 @@ pip install -r requirements.txt
 
 ## 🛠️ HOW TO BUILD
 
-> Make sure you had installed `PyInstaller` before and `noonx_shell.spec` is not deleted
+> Make sure you had installed `PyInstaller` before and `noonx_shell.spec`, `nnx_cli.spec` is not deleted
+1.
 ```bashrc
 pyinstaller --onefile --icon=...\NO_ONX\noonx.ico --add-data "src\config\SETTING.json;src\config" --add-data "src\config\FEATURE.json;src\config" --add-data "src\plugins;src\plugins"  src\noonx_shell.py
+```
+2.
+```bashrc
+pyinstaller --onefile --icon=D:\noonx\noonx.ico --add-data "src\config\SETTING.json;src\config" --add-data "src\config\FEATURE.json;src\config" --add-data "src\plugins;src\plugins" src\nnx_cli.py
 ```
 ---
 
