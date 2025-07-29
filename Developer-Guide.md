@@ -1,5 +1,5 @@
 ✅ **Developer Guide**  
-This guide is for **developers** who want to contribute to or modify NO_ONX. Pull requests and bug reports are welcome via our [Telegram group](https://t.me/+-hUpHRhvj9wyYmE1).
+This guide is for **developers** who want to contribute to or modify NO_ONX.
 
 ## 📦 Install NO_ONX
 
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 > Make sure you had installed `PyInstaller` before and `noonx_shell.spec`, `nnx_cli.spec` is not deleted
 1.
 ```bashrc
-pyinstaller --onefile --icon=...\NO_ONX\noonx.ico --add-data "src\config\SETTING.json;src\config" --add-data "src\config\FEATURE.json;src\config" --add-data "src\plugins;src\plugins"  src\noonx_shell.py
+pyinstaller --onefile --icon=...\NO_ONX\noonx-terminal.ico --add-data "src\config\SETTING.json;src\config" --add-data "src\config\FEATURE.json;src\config" --add-data "src\plugins;src\plugins"  src\noonx_shell.py
 ```
 2.
 ```bashrc
